@@ -44,6 +44,23 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 | `sonarqube` | SonarQube | APPROVE (réserve) | Datadog (sonarqube) |
 | `pulumi` | Pulumi Cloud | APPROVE (réserve) | Sentinel (PulumiCloudAuditLogs) |
 
+Lot 4 ([décision Go / No-Go détaillée](docs/lot4-go-no-go.md)) :
+
+| Package | Produit | Décision | Preuve de demande |
+|---|---|---|---|
+| `jenkins` | Jenkins (Audit Trail) | APPROVE | Google SecOps : parser Jenkins ; tutoriels via Custom Logs faute de package |
+| `argocd` | Argo CD | APPROVE | Datadog argocd ; Google SecOps ARGO_CD |
+| `harbor` | Harbor | APPROVE | Datadog harbor ; Google SecOps HARBOR |
+| `hcp_terraform` | HCP Terraform / Terraform Enterprise | APPROVE | Google SecOps TERRAFORM_ENTERPRISE + HASHICORP_TERRAFORM ; HashiCorp recommande l'envoi de l'audit au SIEM |
+| `teamcity` | JetBrains TeamCity | APPROVE | Datadog teamcity |
+| `octopus_deploy` | Octopus Deploy | APPROVE | Datadog octopus_deploy |
+| `ansible_awx` | Ansible AWX / Automation Controller | APPROVE | Google SecOps : parser Ansible AWX |
+| `sonatype_nexus` | Sonatype Nexus Repository | APPROVE | Google SecOps : parser Nexus Sonatype |
+| `kyverno` | Kyverno | APPROVE | Datadog kyverno ; Google SecOps KYVERNO |
+| `gitea` | Gitea | HOLD | Preuve de demande à trouver |
+| `trivy` | Trivy / Trivy Operator | HOLD | Preuve de demande à trouver |
+| `gatekeeper` | OPA Gatekeeper | HOLD | Preuve de demande à trouver |
+
 ## Autres familles
 
 - [elastic-identity-integrations](https://github.com/zmour/elastic-identity-integrations) : les sources d'identité, d'IAM et de PAM
