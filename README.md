@@ -32,8 +32,8 @@ Le workflow *test-package* (Actions → Run workflow) lance les tests `elastic-p
 | `checkmarx_one` | Checkmarx One | Collect the Checkmarx One audit log (logins, API keys, result triage, configuration) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23181](https://github.com/elastic/integrations/pull/23181) |
 | `gitguardian` | GitGuardian | Collect audit logs and secret incidents from GitGuardian with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23184](https://github.com/elastic/integrations/pull/23184) |
 | `jfrog_artifactory` | JFrog Artifactory | Collect request and router access logs from JFrog Artifactory with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23159](https://github.com/elastic/integrations/pull/23159) |
-| `kong_konnect` | Kong Konnect | Collect Kong Konnect organization audit logs (authentication, authorization and API access) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | — (pas encore soumise) |
-| `buildkite` | Buildkite | Collect the Buildkite organization audit log with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | — (pas encore soumise) |
+| `kong_konnect` | Kong Konnect | Collect Kong Konnect organization audit logs (authentication, authorization and API access) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23345](https://github.com/elastic/integrations/pull/23345) |
+| `buildkite` | Buildkite | Collect the Buildkite organization audit log with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23346](https://github.com/elastic/integrations/pull/23346) |
 
 ## À venir
 
