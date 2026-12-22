@@ -32,6 +32,8 @@ Le workflow *test-package* (Actions → Run workflow) lance les tests `elastic-p
 | `checkmarx_one` | Checkmarx One | Collect the Checkmarx One audit log (logins, API keys, result triage, configuration) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23181](https://github.com/elastic/integrations/pull/23181) |
 | `gitguardian` | GitGuardian | Collect audit logs and secret incidents from GitGuardian with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23184](https://github.com/elastic/integrations/pull/23184) |
 | `jfrog_artifactory` | JFrog Artifactory | Collect request and router access logs from JFrog Artifactory with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23159](https://github.com/elastic/integrations/pull/23159) |
+| `kong_konnect` | Kong Konnect | Collect Kong Konnect organization audit logs (authentication, authorization and API access) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | — (pas encore soumise) |
+| `buildkite` | Buildkite | Collect the Buildkite organization audit log with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | — (pas encore soumise) |
 
 ## À venir
 
@@ -39,8 +41,6 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 
 | Package | Produit | Décision | Preuve de demande |
 |---|---|---|---|
-| `kong` | Kong Gateway / AI Gateway | APPROVE | Issue elastic #19687 (Kong AI Gateway) ; parser Google SecOps ; intégration Datadog |
-| `buildkite` | Buildkite | APPROVE | Issue elastic #18165 ; intégration Datadog |
 | `sonarqube` | SonarQube | APPROVE (réserve) | Datadog (sonarqube) |
 | `pulumi` | Pulumi Cloud | APPROVE (réserve) | Sentinel (PulumiCloudAuditLogs) |
 
